@@ -13,6 +13,7 @@
   1. Queues may be assigned to a channel
   1. Channels have mix support
   1. Channel ducking support
+  1. Fade and crossfade support
 1. Priority system
   1. Channels may be prioritized
   1. Audio may be prioritized
@@ -24,4 +25,5 @@
 1. Additional playback parameters
   1. Volume
   1. Looping
+  1. Sound sheet support
   1. More...
