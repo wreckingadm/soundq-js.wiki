@@ -7,12 +7,14 @@
   1. Ability to empty queue
   1. Ability to test for a sound within the queue
   1. Ability to insert/replace at a specific position within the queue
+  1. Pause/Resume
   1. Support for multiple queues
 1. Channels stubbed out
   1. Audio can be assigned to a channel
   1. Queues may be assigned to a channel
   1. Channels have mix support
   1. Channel ducking support
+  1. Mute/Solo
   1. Fade and crossfade support
 1. Priority system
   1. Channels may be prioritized
