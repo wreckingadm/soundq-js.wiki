@@ -27,5 +27,5 @@
 1. Additional playback parameters
   1. Volume
   1. Looping
-  1. Sound sheet support
+  1. Sound sprite support
   1. More...
